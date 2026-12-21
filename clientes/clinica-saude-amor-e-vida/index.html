@@ -79,8 +79,9 @@ main{padding-top:var(--header)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:var(--header)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;border-radius:12px;transition:opacity .25s}
 .brand:hover{opacity:.85}
-.brand img{width:54px;height:auto;aspect-ratio:120/111}
-.wordmark{display:flex;flex-direction:column;align-items:center;line-height:1.05;font-family:'Lato',sans-serif;color:var(--vinho)}
+.brand img{width:54px;height:auto;aspect-ratio:1/1;object-fit:contain}
+.wordmark{display:flex;flex-direction:column;align-items:center;line-height:1.05;font-family:'Lato',sans-serif;color:#9E0B12}
+.wordmark small,.wordmark em{color:#4A4545}
 .wordmark small{font-size:10px;letter-spacing:.3em;font-weight:400}
 .wordmark strong{font-weight:400;font-size:24px;letter-spacing:-.005em;white-space:nowrap}
 .wordmark em{font-style:normal;font-size:8.5px;letter-spacing:.17em;color:#5a4a46;margin-top:3px;white-space:nowrap}
@@ -149,7 +150,7 @@ section{padding:84px 0}
 .sobre p{margin:0 0 14px;font-size:17px;color:var(--suave)}
 .sobre .btn{margin-top:10px}
 .sobre-logo{border-left:1px solid var(--borda);padding-left:36px;display:flex;flex-direction:column;align-items:center;gap:14px}
-.sobre-logo img{width:130px;aspect-ratio:300/279}
+.sobre-logo img{width:100%;max-width:250px;height:auto;object-fit:contain}
 .sobre-logo .wordmark strong{font-size:27px}
 .sobre-logo .wordmark small{font-size:12px;margin-bottom:4px}
 .sobre-logo .wordmark em{font-size:9.5px;margin-top:6px}
@@ -216,8 +217,7 @@ footer{position:relative;overflow:hidden;background:var(--vinho-esc);color:#F1DC
 .foot-cols a{text-decoration:none;color:#F7E6DD;transition:color .25s,padding-left .25s var(--ease)}
 .foot-cols a:hover{color:#fff;padding-left:4px}
 .foot-cols p{margin:0;line-height:1.7}
-.gigante{font-family:'Lora',serif;font-weight:700;font-size:clamp(32px,8.6vw,150px);line-height:.85;letter-spacing:-.03em;white-space:nowrap;text-align:center;color:transparent;-webkit-text-stroke:1.5px rgba(244,217,204,.35);background:linear-gradient(180deg,rgba(244,217,204,.22),rgba(244,217,204,0) 85%);-webkit-background-clip:text;background-clip:text;margin:8px 0 14px;padding:0 12px;user-select:none}
-.foot-base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding:18px 0 26px;font-size:13px;color:#D9B6A9;border-top:1px solid rgba(255,255,255,.1)}
+.foot-base{margin-top:8px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding:18px 0 26px;font-size:13px;color:#D9B6A9;border-top:1px solid rgba(255,255,255,.1)}
 
 .zap{position:fixed;right:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 26px -8px rgba(0,0,0,.4);transition:transform .25s var(--ease),box-shadow .25s}
 .zap:hover{transform:scale(1.08) translateY(-2px);box-shadow:0 18px 30px -10px rgba(0,0,0,.45)}
@@ -306,7 +306,7 @@ footer{position:relative;overflow:hidden;background:var(--vinho-esc);color:#F1DC
 <header id="topo">
   <div class="wrap nav">
     <a class="brand" href="/" id="logo-link" aria-label="Clínica Saúde, Amor e Vida — voltar ao início">
-      <img src="/img/emblema.webp" alt="" width="120" height="111">
+      <img src="/img/emblema.webp" alt="" width="128" height="127">
       <span class="wordmark"><small>CLÍNICA</small><strong>Saúde, Amor e Vida</strong><em>FISIOTERAPIA, ACUPUNTURA E ESTÉTICA</em></span>
     </a>
     <ul class="menu" id="menu">
@@ -339,7 +339,7 @@ footer{position:relative;overflow:hidden;background:var(--vinho-esc);color:#F1DC
       <a class="btn zaplink" href="#" data-msg="Olá! Vim pelo site e gostaria de agendar um horário."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3Z"/></svg> Agende seu horário pelo WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
     <div class="hero-foto">
-      <img class="marca" src="/img/emblema-grande.webp" alt="" aria-hidden="true" width="300" height="279">
+      <img class="marca" src="/img/emblema-grande.webp" alt="" aria-hidden="true" width="320" height="318">
       <div class="arco"></div>
       <img class="jacira" src="/img/jacira.webp" alt="Fisioterapeuta Jacira França sorrindo, de jaleco branco" width="700" height="700" fetchpriority="high">
       <div class="assinatura"><b>Jacira França</b><span>Fisioterapeuta · CREFITO 386633</span></div>
@@ -381,7 +381,7 @@ footer{position:relative;overflow:hidden;background:var(--vinho-esc);color:#F1DC
 <section class="sobre" id="sobre">
   <div class="wrap sobre-grid">
     <div class="sobre-foto reveal">
-      <img class="marca" src="/img/emblema-grande.webp" alt="" aria-hidden="true" width="300" height="279" loading="lazy">
+      <img class="marca" src="/img/emblema-grande.webp" alt="" aria-hidden="true" width="320" height="318" loading="lazy">
       <img class="ft" src="/img/jacira.webp" alt="Retrato da fisioterapeuta Jacira França" width="700" height="700" loading="lazy">
     </div>
     <div class="reveal">
@@ -391,10 +391,7 @@ footer{position:relative;overflow:hidden;background:var(--vinho-esc);color:#F1DC
       <p>À frente da Clínica Saúde, Amor e Vida, Jacira conduz uma equipe dedicada a oferecer tratamentos eficazes, acolhimento e um atendimento personalizado, sempre com foco na sua qualidade de vida.</p>
       <a class="btn btn-outline zaplink" href="#" data-msg="Olá! Gostaria de conhecer melhor a Clínica Saúde, Amor e Vida.">Saiba mais sobre a clínica <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
-    <div class="sobre-logo reveal" aria-label="Clínica Saúde, Amor e Vida — Fisioterapia, Acupuntura e Estética" role="img">
-      <img src="/img/emblema-grande.webp" alt="" width="300" height="279" loading="lazy">
-      <span class="wordmark" aria-hidden="true"><small>CLÍNICA</small><strong>Saúde, Amor e Vida</strong><em>FISIOTERAPIA, ACUPUNTURA E ESTÉTICA</em></span>
-    </div>
+    <div class="sobre-logo reveal"><img src="/img/logo.webp" alt="Logo da Clínica Saúde, Amor e Vida — Fisioterapia, Acupuntura e Estética" width="560" height="371" loading="lazy"></div>
   </div>
 </section>
 
@@ -475,7 +472,6 @@ footer{position:relative;overflow:hidden;background:var(--vinho-esc);color:#F1DC
       </div>
     </div>
   </div>
-  <div class="gigante" aria-hidden="true">Saúde, Amor e Vida</div>
   <div class="wrap foot-base"><span>© <span id="ano">2026</span> Clínica Saúde, Amor e Vida</span><span>Jacira França · Fisioterapeuta · CREFITO 386633</span></div>
 </footer>
 
