@@ -118,16 +118,20 @@ section{padding:84px 0}
 .titulo::after{transform:scaleX(-1)}
 .titulo h2{font-size:clamp(34px,4vw,46px)}
 .sub{text-align:center;color:var(--suave);max-width:620px;margin:0 auto 40px;font-size:17px}
-.trat-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:stretch}
+.trat-grid{display:block}
 .trat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .trat a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;text-decoration:none;background:linear-gradient(180deg,#fff,#FCF6F0);border:1px solid var(--borda);border-radius:18px;padding:22px 10px 18px;min-height:150px;box-shadow:0 8px 20px -16px rgba(91,42,18,.5);transition:transform .25s var(--ease),border-color .25s,box-shadow .25s var(--ease)}
 .trat a:hover{transform:translateY(-5px);border-color:var(--dourado);box-shadow:0 18px 32px -18px rgba(91,42,18,.55)}
 .trat svg{width:48px;height:48px;color:var(--marrom2);transition:transform .25s var(--ease)}
 .trat a:hover svg{transform:scale(1.08)}
 .trat span{font-weight:700;font-size:15px;color:#4a372c;line-height:1.25}
-.trat-foto{border-radius:22px;overflow:hidden;box-shadow:0 20px 40px -26px rgba(91,42,18,.6)}
-.trat-foto img{width:100%;height:100%;object-fit:cover}
 
+.atend{padding-top:0}
+.atend-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.atend-grid figure{position:relative;margin:0;border-radius:22px;overflow:hidden;aspect-ratio:1104/1456;background:#EADBCB;box-shadow:0 20px 40px -26px rgba(91,42,18,.6)}
+.atend-grid img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.atend-grid figure:hover img{transform:scale(1.04)}
+.atend-grid figcaption{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.93);color:var(--marrom);font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px;box-shadow:0 8px 18px -10px rgba(0,0,0,.35)}
 .sobre{background:linear-gradient(180deg,var(--creme),var(--areia))}
 .sobre-grid{display:grid;grid-template-columns:340px 1fr 290px;gap:44px;align-items:center}
 .sobre-foto{border-radius:26px;overflow:hidden;box-shadow:0 24px 50px -28px rgba(91,42,18,.6);aspect-ratio:1184/1328;background:#EADBCB}
@@ -220,8 +224,6 @@ footer{background:var(--escuro);color:#EBD8C6;padding:76px 0 0}
 
 @media (max-width:1080px){
   .menu{gap:18px}
-  .trat-grid{grid-template-columns:minmax(0,1fr)}
-  .trat-foto{display:none}
   .sobre-grid{grid-template-columns:300px minmax(0,1fr)}
   .difs{grid-column:1/-1;padding:24px 0 0;border-left:0;border-top:1px solid var(--borda);display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
   .dep-grid{grid-template-columns:minmax(0,1fr)}
@@ -247,6 +249,9 @@ footer{background:var(--escuro);color:#EBD8C6;padding:76px 0 0}
   .sobre-grid{grid-template-columns:1fr;gap:30px}
   .sobre-foto{max-width:420px;width:100%;margin:0 auto}
   .local-grid{grid-template-columns:1fr}
+  .atend-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:4px 24px 14px;scrollbar-width:none}
+  .atend-grid::-webkit-scrollbar{display:none}
+  .atend-grid figure{scroll-snap-align:center}
   .cards{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:82%;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 24px 14px;margin:0 -24px;scrollbar-width:none}
   .cards::-webkit-scrollbar{display:none}
   .card{scroll-snap-align:center}
@@ -282,6 +287,7 @@ footer{background:var(--escuro);color:#EBD8C6;padding:76px 0 0}
   .local .btn,.sobre .btn,.foot-cta .btn{width:100%;justify-content:center}
   .google{width:100%}
   .cards{grid-auto-columns:88%;margin:0 -20px;padding:4px 20px 14px}
+  .atend-grid{grid-auto-columns:80%;margin:0 -20px;padding:4px 20px 14px}
   .info a{font-size:20px}
   .faq-q{padding:18px;font-size:16px}
   .faq-a p{padding:0 18px 18px}
@@ -355,7 +361,18 @@ footer{background:var(--escuro);color:#EBD8C6;padding:76px 0 0}
         <a class="zaplink reveal" href="#" data-msg="Olá! Gostaria de saber mais sobre o design de sobrancelhas."><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 24c8-7 20-9 36-2"/><path d="M8 30c6-3 14-3 18 1"/></svg><span>Design de sobrancelhas</span></a>
         <a class="zaplink reveal" href="#" data-msg="Olá! Gostaria de saber mais sobre as massagens corporais."><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 38c-5-4-7-10-7-15s3-10 7-13c4 3 7 8 7 13s-2 11-7 15Z"/><path d="M24 38c-7 0-15-4-18-13 6-2 11-1 14 2M24 38c7 0 15-4 18-13-6-2-11-1-14 2"/></svg><span>Massagens corporais</span></a>
       </div>
-      <div class="trat-foto reveal"><img src="/img/procedimento.webp" alt="Aldeide realizando procedimento facial em uma paciente" width="480" height="566" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="atend" id="atendimento">
+  <div class="wrap">
+    <div class="titulo"><h2>Aldeide em atendimento</h2></div>
+    <p class="sub">Técnica, cuidado e higiene em cada detalhe do seu procedimento.</p>
+    <div class="atend-grid">
+      <figure class="reveal"><img src="/img/atendimento-1.jpg" alt="Aldeide fazendo o design de sobrancelhas de uma cliente deitada na maca" width="1104" height="1456" loading="lazy"><figcaption>Design de sobrancelhas</figcaption></figure>
+      <figure class="reveal"><img src="/img/atendimento-2.jpg" alt="Aldeide finalizando as sobrancelhas de uma cliente com pincel" width="1104" height="1456" loading="lazy"><figcaption>Acabamento das sobrancelhas</figcaption></figure>
+      <figure class="reveal"><img src="/img/atendimento-3.jpg" alt="Aldeide aplicando espuma de limpeza no rosto de um cliente" width="1104" height="1456" loading="lazy"><figcaption>Limpeza de pele</figcaption></figure>
     </div>
   </div>
 </section>
