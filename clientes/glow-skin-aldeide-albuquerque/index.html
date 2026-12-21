@@ -75,7 +75,7 @@ main{padding-top:var(--header)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:var(--header)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;border-radius:12px;transition:opacity .25s}
 .brand:hover{opacity:.85}
-.mono{width:50px;height:50px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;border:1.5px solid var(--dourado);color:var(--marrom);font-family:'Cormorant Garamond',serif;font-weight:600;font-size:22px;letter-spacing:-.02em;background:#fff}
+.logo-topo{height:64px;width:auto;flex:none}
 .wordmark{display:flex;flex-direction:column;align-items:center;line-height:1}
 .wordmark strong{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:25px;color:var(--marrom);white-space:nowrap}
 .wordmark span{font-size:10.5px;letter-spacing:.32em;color:var(--marrom2);font-weight:700;margin-top:5px;display:flex;align-items:center;gap:8px;white-space:nowrap}
@@ -107,13 +107,10 @@ header.aberto .burger .l3{transform:translateY(-5px) rotate(-45deg)}
 .stats li:first-child{padding-left:0;border:0}
 .stats b{display:block;font-size:15px;color:var(--texto)}
 .stats svg{width:30px;height:30px;color:var(--dourado);flex:none}
-.hero-foto{position:relative;align-self:end;display:flex;justify-content:center}
-.hero-foto .halo{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:86%;aspect-ratio:1;border-radius:50% 50% 0 0;background:linear-gradient(180deg,#E6C6A6,#F2E1D0 72%)}
-.hero-foto .fio{position:absolute;right:2%;top:12%;width:46%;height:60%;border-top:1.5px solid var(--ouro);border-right:1.5px solid var(--ouro);border-radius:0 60% 0 0;opacity:.6}
-.hero-foto img.aldeide{position:relative;width:min(580px,100%);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 92%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 92%,transparent 100%)}
-.selo{position:absolute;left:0;bottom:28px;background:rgba(255,255,255,.94);border-radius:16px;padding:12px 18px;box-shadow:0 12px 30px -14px rgba(91,42,18,.45);line-height:1.25}
-.selo b{font-family:'Cormorant Garamond',serif;color:var(--marrom);font-size:21px;display:block}
-.selo span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--suave)}
+.hero-foto{position:relative;align-self:center;display:flex;justify-content:center;padding:40px 0}
+.hero-foto .fio{position:absolute;left:50%;top:40px;width:min(450px,100%);aspect-ratio:1200/1312;margin-left:calc(min(450px,100%) / -2);border:1.5px solid var(--ouro);border-radius:26px;opacity:.7;transform:translate(18px,-14px)}
+.moldura{position:relative;margin:0;width:min(450px,100%);aspect-ratio:1200/1312;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(91,42,18,.55);background:#EADBCB}
+.moldura img{width:100%;height:100%;object-fit:contain}
 
 section{padding:84px 0}
 .titulo{display:flex;align-items:center;justify-content:center;gap:24px;text-align:center;margin-bottom:12px}
@@ -133,8 +130,8 @@ section{padding:84px 0}
 
 .sobre{background:linear-gradient(180deg,var(--creme),var(--areia))}
 .sobre-grid{display:grid;grid-template-columns:340px 1fr 290px;gap:44px;align-items:center}
-.sobre-foto{border-radius:26px;overflow:hidden;box-shadow:0 24px 50px -28px rgba(91,42,18,.6);aspect-ratio:1/0.92}
-.sobre-foto img{width:100%;height:100%;object-fit:cover}
+.sobre-foto{border-radius:26px;overflow:hidden;box-shadow:0 24px 50px -28px rgba(91,42,18,.6);aspect-ratio:1184/1328;background:#EADBCB}
+.sobre-foto img{width:100%;height:100%;object-fit:contain}
 .sobre h2{font-size:clamp(34px,3.8vw,46px);margin:10px 0 18px}
 .sobre p{margin:0 0 14px;font-size:17px;color:var(--suave)}
 .sobre .btn{margin-top:10px}
@@ -206,6 +203,7 @@ footer{background:var(--escuro);color:#EBD8C6;padding:76px 0 0}
 .foot-cta h2 i{color:var(--ouro)}
 .foot-cta p{margin:12px 0 0;color:#DCC2AC;font-size:17px;max-width:560px}
 .foot-cols{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px;padding:44px 0}
+.foot-logo{width:170px;height:auto;margin-bottom:18px}
 .foot-cols h3{font-family:'Nunito Sans',sans-serif;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--ouro);margin:0 0 14px;font-weight:700}
 .foot-cols ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 .foot-cols a{text-decoration:none;color:#F6E7D8;transition:color .25s,padding-left .25s var(--ease)}
@@ -242,7 +240,9 @@ footer{background:var(--escuro);color:#EBD8C6;padding:76px 0 0}
   .menu a::after{display:none}
   .hero .wrap{grid-template-columns:1fr;min-height:0;gap:0}
   .hero-txt{padding:36px 0 8px}
-  .hero-foto img.aldeide{width:min(460px,96%)}
+  .hero-foto{padding:24px 0 40px}
+  .moldura{width:min(400px,92%)}
+  .hero-foto .fio{top:24px;width:min(400px,92%);margin-left:calc(min(400px,92%) / -2)}
   .trat{grid-template-columns:repeat(2,minmax(0,1fr))}
   .sobre-grid{grid-template-columns:1fr;gap:30px}
   .sobre-foto{max-width:420px;width:100%;margin:0 auto}
@@ -257,7 +257,7 @@ footer{background:var(--escuro);color:#EBD8C6;padding:76px 0 0}
 }
 @media (max-width:560px){
   :root{--header:72px}
-  .mono{width:42px;height:42px;font-size:19px}
+  .logo-topo{height:52px}
   .wordmark strong{font-size:21px}
   .wordmark span{font-size:9px;letter-spacing:.26em}
   .nav .wordmark em{display:none}
@@ -271,8 +271,7 @@ footer{background:var(--escuro);color:#EBD8C6;padding:76px 0 0}
   .stats b{font-size:14px}
   .hero-txt .btn svg:last-child{display:none}
   .hero-txt .btn{width:100%;justify-content:center}
-  .selo{bottom:14px;padding:10px 14px}
-  .selo b{font-size:18px}
+  .hero-foto .fio{transform:translate(10px,-10px)}
   .trat{gap:12px}
   .trat a{min-height:128px;padding:18px 8px}
   .trat svg{width:42px;height:42px}
@@ -302,8 +301,8 @@ footer{background:var(--escuro);color:#EBD8C6;padding:76px 0 0}
 <header id="topo">
   <div class="wrap nav">
     <a class="brand" href="/" id="logo-link" aria-label="Glow Skin Aldeide Albuquerque — voltar ao início">
-      <span class="mono" aria-hidden="true">AA</span>
-      <span class="wordmark"><strong>Aldeide Albuquerque</strong><span>GLOW SKIN</span><em>ESTÉTICA &amp; CLÍNICA</em></span>
+      <img class="logo-topo" src="/img/logo-topo.webp" alt="" width="195" height="150">
+      <span class="wordmark"><strong>Aldeide Albuquerque</strong><span>CLÍNICA &amp; ESTÉTICA</span></span>
     </a>
     <ul class="menu" id="menu">
       <li><a href="#inicio">Início</a></li>
@@ -335,10 +334,8 @@ footer{background:var(--escuro);color:#EBD8C6;padding:76px 0 0}
       <a class="btn zaplink" href="#" data-msg="Olá! Vim pelo site e gostaria de agendar uma avaliação."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3Z"/></svg> Agende sua avaliação agora <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
     <div class="hero-foto">
-      <div class="halo"></div>
       <div class="fio" aria-hidden="true"></div>
-      <img class="aldeide" src="/img/aldeide.webp" alt="Aldeide Albuquerque, esteticista da Glow Skin, sorrindo com a mão no queixo" width="896" height="856" fetchpriority="high">
-      <div class="selo"><b>Aldeide Albuquerque</b><span>Glow Skin · Estética &amp; Clínica</span></div>
+      <figure class="moldura"><img src="/img/aldeide.jpg" alt="Aldeide Albuquerque, da Glow Skin, sorrindo com a mão no queixo" width="1200" height="1312" fetchpriority="high"></figure>
     </div>
   </div>
 </section>
@@ -365,7 +362,7 @@ footer{background:var(--escuro);color:#EBD8C6;padding:76px 0 0}
 
 <section class="sobre" id="sobre">
   <div class="wrap sobre-grid">
-    <div class="sobre-foto reveal"><img src="/img/sobre.webp" alt="Aldeide Albuquerque no espaço da Glow Skin" width="616" height="450" loading="lazy"></div>
+    <div class="sobre-foto reveal"><img src="/img/aldeide-sobre.jpg" alt="Aldeide Albuquerque no espaço da Glow Skin, com o nome dela na parede ao fundo" width="1184" height="1328" loading="lazy"></div>
     <div class="reveal">
       <div class="eyebrow">Sobre a profissional</div>
       <h2>Conheça Aldeide Albuquerque</h2>
@@ -458,6 +455,7 @@ footer{background:var(--escuro);color:#EBD8C6;padding:76px 0 0}
     </div>
     <div class="foot-cols">
       <div>
+        <img class="foot-logo" src="/img/logo.webp" alt="Logo Glow Skin Clínica &amp; Estética — Aldeide Albuquerque" width="520" height="491">
         <h3>Glow Skin · Aldeide Albuquerque</h3>
         <p>Estética facial e corporal em Manaus, com tecnologia segura e foco na beleza natural da sua pele.</p>
       </div>
