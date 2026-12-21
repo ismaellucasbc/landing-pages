@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://clinica-saude-amor-e-vida.vercel.app/sitemap.xml
